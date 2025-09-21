@@ -23,6 +23,7 @@ module "ec2" {
   subnets = module.vpc.subnet_ids
 }
 
+
 module "alb" {
   source    = "./modules/alb"
   sg_id     = module.sg.sg_id
